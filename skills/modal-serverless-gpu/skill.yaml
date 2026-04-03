@@ -1,0 +1,16 @@
+name: modal-serverless-gpu
+version: 1.0.0
+description: "Modal Serverless GPU — deploy Python functions with GPUs, web endpoints, and scaling"
+author: Community
+license: MIT
+tags:
+  - modal
+  - serverless
+  - gpu
+  - cloud
+  - deployment
+  - inference
+  - training
+dependencies:
+  required:
+    - modal
